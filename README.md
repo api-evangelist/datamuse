@@ -74,8 +74,8 @@ Everything profiled for Datamuse is published on APIs.io rather than in this rep
 
 ### APIs (2)
 
-- [Datamuse Suggestions API](https://apis.io/apis/datamuse/datamuse-suggestions-api/) — Autocomplete suggestions with spelling correction and semantic fallback.
 - [Datamuse Words API](https://apis.io/apis/datamuse/datamuse-words-api/) — Word-finding queries combining semantic, phonetic, orthographic, and vocabulary constraints.
+- [Datamuse Pets API](https://apis.io/apis/datamuse/datamuse-pets-api/) — The Pets API from Datamuse — 1 operation(s) for pets.
 
 ### Published properties
 
@@ -174,27 +174,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 40.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 54.1 |
+| Discoverability | 66.1 |
+| Contract quality | 60.8 |
 | Contract governance | 27.3 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 41.7 |
-| Access clarity | 36.8 |
+| Access clarity | 38.3 |
 
-**Agent readiness 24.3** — agent-aware
+**Agent readiness 20.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | na |
+| Reversibility Documented | — |
 | MCP Server | — |
 | Auth Clarity | — |
-| Idempotency | na |
+| Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
@@ -203,15 +203,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | na |
+| Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/datamuse/](https://apis.io/providers/datamuse/).
 
